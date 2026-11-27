@@ -1,0 +1,6 @@
+{
+  "name": "K.M. Mothupi Butchery & Chisanyama",
+  "description": "Fresh Meat. Real Flavour. Proper Chisanyama. Your destination for daily meals, quality bulk meat and unforgettable spit braai experiences in Seshego, Polokwane.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
